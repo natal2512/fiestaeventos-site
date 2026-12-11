@@ -8,7 +8,7 @@ const address='Rua Bento Vieira de Castro, 341, Vila Santana, São Paulo – SP'
 const services=[{name:'Início',id:'inicio'},
 {name:'Buffet Corporativo',id:'corporativo',photo:'cafe',videos:[['buffet-corporativo-almoco-jantar','Almoço e jantar'],['buffet-corporativo-papo-em-dia','Fiesta Eventos no Papo em Dia'],['buffet-festas','Buffet para festas']],place:'São Paulo, ABCD e Guarulhos',
 copy:'Do café de boas-vindas ao jantar de confraternização, montamos o buffet na sua empresa ou no espaço do evento.',
-list:['Coffee break, almoço ou jantar','Visita técnica e identificação dos ingredientes dos lanches','Experiência em eventos para grande número de convidados'],cta:'Pedir proposta'},
+list:['Coffee break, almoço ou jantar','Visita técnica ao local - Identificação e personalização dos cardápios e serviços','Experiência em eventos para grande número de convidados'],cta:'Pedir proposta'},
 {name:'Buffet para Festas',id:'festas',photo:'festa',videos:[['casamento-luana-jose','Casamento de Luana e José'],['buffet-corporativo-papo-em-dia','Fiesta Eventos no Papo em Dia']],place:'No seu endereço ou no nosso salão',
 copy:'Aniversários, festas de 15 anos e casamentos com cardápio escolhido com você. Nossa equipe monta o buffet e serve seus convidados.',
 list:['Almoço, jantar ou churrasco','Opções de recepção, saladas e pratos quentes','Atendemos São Paulo, ABCD e Guarulhos'],cta:'Pedir orçamento'},
@@ -17,14 +17,19 @@ copy:'Receba até 150 convidados no salão da Fiesta. Consulte a data da festa e
 list:['Mesas e cadeiras inclusas','Cozinha com fogão e freezer','Rua Bento Vieira de Castro, 341, Vila Santana'],cta:'Consultar data'}]
 const menus=[['Coffee break','lanche','Pão de queijo, lanches, bolos, frutas, sucos e café para a recepção ou o intervalo.'],['Almoço','saladas-para-almoco','Saladas, acompanhamentos e pratos quentes servidos em mesa de buffet.'],['Jantar','assado','Mesa de recepção com frios, carnes assadas e acompanhamentos.'],['Churrasco','assado','Espetos na brasa, arroz, massas e acompanhamentos.']]
 const photos=[
+['locacao-00','Locação de espaço Fiesta · salão e balcão',3],['locacao-01','Locação de espaço Fiesta · entrada do salão',3],['locacao-01a','Locação de espaço Fiesta · visão do salão pelas portas',3],['locacao-02','Locação de espaço Fiesta · salão vazio',3],['locacao-04','Locação de espaço Fiesta · salão amplo',3],['locacao-05','Locação de espaço Fiesta · mesas e cadeiras',3],['locacao-06','Locação de espaço Fiesta · salão e cadeiras',3],['locacao-07','Locação de espaço Fiesta · salão visto da entrada',3],['locacao-08','Locação de espaço Fiesta · sala de espera',3],['locacao-09','Locação de espaço Fiesta · sala de espera e mesa',3],['locacao-10','Locação de espaço Fiesta · sala de atendimento',3],['locacao-11','Locação de espaço Fiesta · corredor de acesso',3],['locacao-12','Locação de espaço Fiesta · banheiro',3],['locacao-13','Locação de espaço Fiesta · cozinha e balcão',3],['locacao-14','Locação de espaço Fiesta · cozinha equipada',3],['locacao-15','Locação de espaço Fiesta · salão montado para evento',3],
 ['empresa','Coffee break no Teatro Bandeirantes',1],['festa','Buffet de casamento',2],['salao','Salão da Vila Santana',3],
+['casal-brinde-casamento','Noivos brindam durante a festa de casamento',2],['casal-bolo-casamento','Noivos ao lado do bolo de casamento',2],['mesa-talheres-evento','Mesa de evento preparada com talheres',2],['mesa-buffet-evento','Mesa de buffet montada para evento',2],['prato-jantar-especial','Prato especial servido em jantar',2],['casal-limo-casamento','Casal de noivos ao lado da limousine',2],['noivos-no-limo','Noivos dentro da limousine',2],['noivos-brinde-casamento','Noivos brindam junto à limousine',2],['buffet-pratos-quentes','Buffet com pratos quentes e acompanhamentos',2],['melancia-decorada','Melancia decorada para evento',2],['mesa-frutas-decoradas','Mesa de frutas decoradas para festa',2],['mesa-buffet-casamento','Mesa de buffet em festa de casamento',2],['noivos-no-buffet','Noivos servindo-se no buffet',2],['salao-festa-amarelo','Salão de festas montado com mesas e decoração amarela',2],
 ['lanche','Lanches do coffee break',1],['doces','Mesa de doces e flores',2],['assado','Assado com acompanhamentos',4],
 ['cafe','Café para 600 convidados',1],['quinze','Festa de 15 anos',2],['mesas','Salão com mesas redondas',3],
 ['camarao','Camarões servidos à mesa',4],['identificacao-dos-lanches','Identificação dos lanches',1],['aniversario','Mesa de aniversário',2],
 ['bolinhos','Bolinhos individuais',1],['entrada','Entrada do salão decorada para festa infantil',3],['buffet','Buffet ao ar livre',2],
 ['frutas','Mesa de frutas',4],['luzes','Mesa do bolo e cortina de luzes',3],['espetos-na-brasa','Espetos na brasa',4],
 ['sanduiches','Sanduíches para coffee break',1],['frios','Tábua de frios',4],['pao-de-queijo','Pão de queijo',1],
-['almoco','Convidado no buffet',2],['saladas-para-almoco','Saladas para o almoço',4],['churrasco-e-acompanhamentos','Churrasco e acompanhamentos',4]]
+['almoco','Convidado no buffet',2],['saladas-para-almoco','Saladas para o almoço',4],['churrasco-e-acompanhamentos','Churrasco e acompanhamentos',4],['coffee-break-mini-sanduiches','Mini sanduíches variados para coffee break',1],['coffee-break-bolo','Bolo caseiro servido em porções',1],['buffet-corporativo-frutas','Bandeja de frutas frescas',1],['buffet-corporativo-suco-uva','Suco de uva servido em suqueira Fiesta',1],['buffet-corporativo-agua-coco','Água de coco servida em suqueira Fiesta',1],['buffet-corporativo-bebidas','Estação de bebidas com suqueiras',1],['buffet-corporativo-bebidas-quentes','Estação com chocolate cremoso e copos',1],['coffee-break-sanduiches-frios','Sanduíches variados para coffee break',1],['buffet-corporativo-chocolate','Chocolate cremoso servido em suqueira',1],['buffet-corporativo-cafe','Café preto servido em suqueira Fiesta',1]]
+const corporatePhotos=[['coffee-break-mini-sanduiches','Mini sanduíches variados para coffee break'],['coffee-break-bolo','Bolo caseiro servido em porções'],['buffet-corporativo-frutas','Bandeja de frutas frescas'],['buffet-corporativo-suco-uva','Suco de uva servido em suqueira Fiesta'],['buffet-corporativo-agua-coco','Água de coco servida em suqueira Fiesta'],['buffet-corporativo-bebidas','Estação de bebidas com suqueiras'],['buffet-corporativo-bebidas-quentes','Estação com chocolate cremoso e copos'],['coffee-break-sanduiches-frios','Sanduíches variados para coffee break'],['buffet-corporativo-chocolate','Chocolate cremoso servido em suqueira'],['buffet-corporativo-cafe','Café preto servido em suqueira Fiesta']]
+const corporateGallery='<section class="corp-gallery"><h3>Sabores do nosso buffet corporativo</h3><div class="corp-gallery-grid">'+corporatePhotos.map(([img,label])=>'<figure><img src="img/'+img+'.webp" alt="'+label+'" loading="lazy"><figcaption>'+label+'</figcaption></figure>').join('')+'</div></section>'
+
 const faq=[
 ['Quais regiões vocês atendem?','São Paulo capital, Guarulhos, Santo André, São Bernardo do Campo, São Caetano do Sul e Diadema.'],
 ['Posso contratar o buffet no meu endereço?','Sim. Levamos a equipe e montamos o buffet em casas, empresas e espaços para eventos.'],
@@ -67,17 +72,20 @@ function displayPage(n,dir=0,save=true){
  n=(n+4)%4
  let s=services[n],old=page
  page=n
- movie.hidden=n===1||n===2
- movie.dataset.film=n===3?'salao-9x16':'fiesta'
- movie.setAttribute('aria-label',n===3?'Ver vídeo do salão':'Ver vídeo da Fiesta')
+ movie.hidden=n!==3
+ movie.dataset.film='salao-9x16'
+ movie.setAttribute('aria-label','Ver vídeo do salão')
  if(save&&location.hash!=='#'+s.id){
  try{history.pushState(null,'','#'+s.id)}catch{location.hash=s.id}
  }
  home.hidden=!!n;detail.hidden=!n
- if(n)detail.innerHTML=`<figure><img src="img/${s.photo}.webp" alt="${s.name}">${s.film?'<button data-film="'+s.film+'">'+icon('play')+s.label+'</button>':''}</figure>
+ if(n){
+ const hero=n===1?`<figure class="corp-carousel"><img class="corp-motion" src="img/corporativo-gamaro-17.webp" alt="Buffet corporativo no Teatro Gamaro, com mesa de doces e convidados"></figure>`:`<figure><img src="img/${s.photo}.webp" alt="${s.name}">${s.film?'<button data-film="'+s.film+'">'+icon('play')+s.label+'</button>':''}</figure>`
+ detail.innerHTML=`${hero}
  <div><button class="back" data-page="0">Todos os serviços</button>
  <div class="eyebrow">${s.place}</div><h2 tabindex="-1">${s.name}</h2><p>${s.copy}</p><ul>${s.list.map(x=>'<li>'+x+'</li>').join('')}</ul>
- <div class="actions"><button class="gold quote">${icon('whatsapp')}${s.cta}</button><button class="ghost" data-open="${n===3?'galeria':'menu'}">${n===3?'Ver fotos':'Ver cardápios'}</button></div>${s.videos?'<div class="service-videos"><div class="video-heading">Conheça o nosso trabalho</div><div class="video-options">'+s.videos.map(([id,title])=>'<button class="video-option" data-film="'+id+'"><img src="img/'+id+'.webp" alt=""><span>'+icon('play')+'<span>Assistir ao vídeo<small>'+title+'</small></span></span></button>').join('')+'</div></div>':''}</div>`
+ <div class="actions"><button class="gold quote">${icon('whatsapp')}${s.cta}</button><button class="ghost" data-open="${n===3?'galeria':'menu'}">${n===3?'Ver fotos':'Ver cardápios'}</button></div>${s.videos?'<div class="service-videos"><div class="video-heading">Conheça o nosso trabalho</div><div class="video-options">'+s.videos.map(([id,title])=>'<button class="video-option" data-film="'+id+'"><img src="img/'+id+'.webp" alt=""><span>'+icon('play')+'<span>Assistir ao vídeo<small>'+title+'</small></span></span></button>').join('')+'</div></div>':''}</div>${n===1?corporateGallery:''}`
+ }
  all('nav [data-page], #dots button').forEach(b=>{
  let active=Number(b.dataset.page)===page;b.classList.toggle('active',active)
  active?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')
